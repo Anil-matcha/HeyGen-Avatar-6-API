@@ -6,6 +6,7 @@ Create lip-synced talking-avatar videos with HeyGen Avatar 6 and the faster, low
 
 ## Related Projects
 
+- [HeyGen Avatar 6 API on Hugging Face](https://huggingface.co/Muapi/HeyGen-Avatar-6-API) — model card, pricing and OpenAPI file
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [AI-Avatar-Lipsync-API](https://github.com/Anil-matcha/AI-Avatar-Lipsync-API) — Compare Muapi avatar and lipsync endpoints with runnable examples.
 - [Text-to-Speech-API](https://github.com/Anil-matcha/Text-to-Speech-API) — Generate the narration audio an avatar video needs.
